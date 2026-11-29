@@ -3,3 +3,12 @@ export type Env = {
 };
 
 export type FetchResult = { ok: true; html: string } | { ok: false; error: string };
+
+export type ExtractionResult = {
+  coreLanguage: string | null;
+  salaryMin: number | null;
+  salaryMax: number | null;
+  statedYearsRequired: number | null;
+  noAiToolsRoundStated: boolean;
+  extractionConfidence: 'high' | 'low';
+};
