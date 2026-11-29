@@ -14,6 +14,17 @@ describe('fetchPostingHtml', () => {
     expect(result).toEqual({ ok: false, error: expect.stringContaining('network timeout') });
   });
 
+  it('returns ok:false with a timeout message when the request is aborted by the timeout signal', async () => {
+    const timeoutError = new Error('The operation was aborted due to timeout');
+    timeoutError.name = 'TimeoutError';
+    const fetchMock = vi.fn().mockRejectedValue(timeoutError);
+    vi.stubGlobal('fetch', fetchMock);
+    const result = await fetchPostingHtml('https://example.com/job');
+    expect(result).toEqual({ ok: false, error: expect.stringMatching(/timed out/i) });
+    // Confirms the timeout signal is actually passed to fetch, not just handled in the catch.
+    expect(fetchMock.mock.calls[0][1]).toHaveProperty('signal');
+  });
+
   it('returns ok:true with the HTML body on a 200 response', async () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, status: 200, text: async () => '<html>job</html>' }));
     const result = await fetchPostingHtml('https://example.com/job');
