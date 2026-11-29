@@ -12,3 +12,5 @@ export type ExtractionResult = {
   noAiToolsRoundStated: boolean;
   extractionConfidence: 'high' | 'low';
 };
+
+export type ValidationOutcome = { valid: boolean; issues: string[] };
