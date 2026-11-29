@@ -35,3 +35,9 @@ export type ScreeningReport = {
   fields: ExtractionResult | null;
   dealbreakers: DealbreakerReport | null;
 };
+
+export type EvalItem = {
+  url: string;
+  groundTruthFields: ExtractionResult;
+  groundTruthDealbreakers: DealbreakerReport;
+};
