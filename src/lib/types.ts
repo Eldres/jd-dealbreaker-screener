@@ -14,3 +14,8 @@ export type ExtractionResult = {
 };
 
 export type ValidationOutcome = { valid: boolean; issues: string[] };
+
+export type RetryResult = {
+  status: 'ok' | 'retried-ok' | 'extraction-failed';
+  result: ExtractionResult | null;
+};
