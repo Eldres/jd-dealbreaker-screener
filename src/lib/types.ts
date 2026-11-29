@@ -28,3 +28,10 @@ export type DealbreakerReport = {
   salaryFloor: Flag;
   seniorityMismatch: Flag;
 };
+
+export type ScreeningReport = {
+  url: string;
+  status: 'ok' | 'retried-ok' | 'extraction-failed' | 'fetch-failed';
+  fields: ExtractionResult | null;
+  dealbreakers: DealbreakerReport | null;
+};
