@@ -19,3 +19,12 @@ export type RetryResult = {
   status: 'ok' | 'retried-ok' | 'extraction-failed';
   result: ExtractionResult | null;
 };
+
+export type Flag = 'pass' | 'fail' | 'needs-review';
+
+export type DealbreakerReport = {
+  stackMismatch: Flag;
+  interviewFormatMismatch: Flag;
+  salaryFloor: Flag;
+  seniorityMismatch: Flag;
+};
