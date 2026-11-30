@@ -36,4 +36,14 @@ describe('extractFields', () => {
     expect(result.coreLanguage).toBeNull();
     expect(result.extractionConfidence).toBe('low');
   });
+
+  it('short-circuits empty or whitespace-only text without calling the model', async () => {
+    const fallback = {
+      coreLanguage: null, salaryMin: null, salaryMax: null,
+      statedYearsRequired: null, noAiToolsRoundStated: false, extractionConfidence: 'low',
+    };
+    expect(await extractFields('')).toEqual(fallback);
+    expect(await extractFields('   ')).toEqual(fallback);
+    expect(generateText).not.toHaveBeenCalled();
+  });
 });

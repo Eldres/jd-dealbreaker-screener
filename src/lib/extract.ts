@@ -21,6 +21,13 @@ const systemPrompt = [
 ].join('\n');
 
 export async function extractFields(text: string): Promise<ExtractionResult> {
+  // No text means nothing was stated: skip the billed call (the API rejects empty text blocks).
+  if (text.trim() === '') {
+    return {
+      coreLanguage: null, salaryMin: null, salaryMax: null,
+      statedYearsRequired: null, noAiToolsRoundStated: false, extractionConfidence: 'low',
+    };
+  }
   const { output } = await generateText({
     model: anthropic('claude-sonnet-5-5'),
     output: Output.object({ schema: extractionSchema }),
