@@ -20,7 +20,7 @@ const systemPrompt = [
   'Set extractionConfidence to "low" whenever you had to infer a value rather than read it directly.',
 ].join('\n');
 
-export async function extractFields(text: string): Promise<ExtractionResult> {
+export async function extractFields(text: string, priorIssues?: string[]): Promise<ExtractionResult> {
   // No text means nothing was stated: skip the billed call (the API rejects empty text blocks).
   if (text.trim() === '') {
     return {
@@ -28,11 +28,14 @@ export async function extractFields(text: string): Promise<ExtractionResult> {
       statedYearsRequired: null, noAiToolsRoundStated: false, extractionConfidence: 'low',
     };
   }
+  const prompt = priorIssues && priorIssues.length > 0
+    ? `${text}\n\nYour previous attempt had these issues: ${priorIssues.join('; ')}. Correct them.`
+    : text;
   const { output } = await generateText({
     model: anthropic('claude-sonnet-5-5'),
     output: Output.object({ schema: extractionSchema }),
     system: systemPrompt,
-    prompt: text,
+    prompt,
   });
   if (output === undefined) {
     throw new Error('Field extraction returned no structured output');
