@@ -84,6 +84,14 @@ badly, but because this eval set has no positive examples to measure it against.
 set drawn from a wider salary range would be needed to actually measure this rule's precision and
 recall.
 
+The same gap applies to `seniorityMismatch`: this eval set also has zero `fail` ground-truth
+labels for it (22 `pass`, 9 `needs-review`, 0 `fail`), for the same underlying reason, Josh's own
+applications rarely state a 10+ year requirement he'd still apply against. So `seniorityMismatch`'s
+precision and recall are the same defined 0-on-empty-denominator case, not a measurement of the
+rule's real performance. Only `stackMismatch` (7 real `fail` labels) and `interviewFormatMismatch`
+(2 real `fail` labels) have actual positive ground truth in this eval set to measure precision and
+recall against.
+
 **Scoring** (`eval/scoring.ts`):
 
 - **Field accuracy**: for each of the five scored fields (everything but `extractionConfidence`,
@@ -120,15 +128,20 @@ Real run against all 31 items in `eval/eval-set.json`, from `eval/results/2026-1
 | `stackMismatch` | 0.250 | 0.500 |
 | `interviewFormatMismatch` | 1.000 | 0.500 |
 | `salaryFloor` | 0 (no positives in this eval set) | 0 (no positives in this eval set) |
-| `seniorityMismatch` | 0 | 0 |
+| `seniorityMismatch` | 0 (no positives in this eval set) | 0 (no positives in this eval set) |
 
 These numbers are the real, unmodified output of a real run, not a target or a simulation.
 Several of Josh's real applications are now months old; some postings in the eval set may have
 been taken down, edited, or otherwise changed since they were originally hand-labeled, which
-would show up here as extraction misses rather than agent error. The modest field accuracy and
-the `seniorityMismatch`/`stackMismatch` scores are a real, current signal of where the extraction
-step needs work, not numbers rounded or chosen to look better than the pipeline currently
-performs.
+would show up here as extraction misses rather than agent error. The modest field accuracy is a
+real, current signal of where the extraction step needs work, not numbers rounded or chosen to
+look better than the pipeline currently performs. Of the two rules with real positive ground
+truth to measure against, `stackMismatch`'s precision/recall is also a real signal worth
+investigating; `interviewFormatMismatch`'s recall of 0.5 is real too, built on only 2 ground-truth
+`fail` examples, so it should be read as a small-sample result, not a precise rate.
+`salaryFloor` and `seniorityMismatch` both show `0`/`0` only because this eval set has zero
+ground-truth `fail` examples for either rule (see "Known limitation of this eval set" above),
+not because those rules are performing badly.
 
 ## Setup
 
