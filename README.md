@@ -149,3 +149,16 @@ not because those rules are performing badly.
 2. Copy `.env.example` to `.env` and set `ANTHROPIC_API_KEY`.
 3. `npx vitest run` to run the tests.
 4. `npm run dev` to run the web UI locally, or `npx tsx src/cli.ts <job-posting-url>` for the CLI.
+
+## Known limitations
+
+`fetchPostingHtml` (`src/lib/fetch-posting.ts`) blocks the obvious SSRF targets before issuing
+the real request: localhost/loopback, `169.254.0.0/16` (link-local, which covers cloud metadata
+endpoints like `169.254.169.254`), and the private ranges `10.0.0.0/8`, `172.16.0.0/12`, and
+`192.168.0.0/16`, plus any non-`http`/`https` scheme. This is a hostname/IP-literal blocklist, not
+an exhaustive one, it does not resolve DNS to check for DNS rebinding (a public hostname that
+resolves to a private address at request time), so a sufficiently motivated attacker could still
+route around it. Separately, posting text fetched from an arbitrary URL is untrusted input: a
+malicious posting could attempt prompt injection against the extraction step in `src/lib/extract.ts`.
+The system prompt's instructions (read only what's stated, never infer) constrain this but don't
+fully eliminate it, since the model ultimately reads attacker-controlled text as part of its input.
