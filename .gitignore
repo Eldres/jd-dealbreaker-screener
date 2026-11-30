@@ -4,6 +4,7 @@ dist/
 .superpowers/
 .next/
 next-env.d.ts
+.claude/
 
 # eval/run-eval.test.ts writes a throwaway results file on every test run (it doesn't mock fs).
 # The one real, committed eval run's results file stays tracked regardless of this rule.
