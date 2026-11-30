@@ -30,4 +30,54 @@ describe('fetchPostingHtml', () => {
     const result = await fetchPostingHtml('https://example.com/job');
     expect(result).toEqual({ ok: true, html: '<html>job</html>' });
   });
+
+  describe('SSRF protection', () => {
+    it('rejects a localhost URL without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('http://localhost:3000/admin');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
+    it('rejects the cloud metadata link-local address without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('http://169.254.169.254/latest/meta-data/');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
+    it('rejects a private 10.x address without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('http://10.0.0.5/internal');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
+    it('rejects a private 192.168.x address without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('http://192.168.1.1/internal');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
+    it('rejects a non-http(s) scheme without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('file:///etc/passwd');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
+    it('still allows a public https URL through to fetch', async () => {
+      const fetchMock = vi.fn().mockResolvedValue({ ok: true, status: 200, text: async () => '<html>job</html>' });
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('https://example.com/job');
+      expect(result).toEqual({ ok: true, html: '<html>job</html>' });
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+    });
+  });
 });
