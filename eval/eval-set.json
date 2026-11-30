@@ -1,0 +1,157 @@
+[
+  {
+    "url": "https://spade.com/careers/jobs/087011f5-17f1-4f27-a352-ac11f6a5ba58/?utm_source=rGY60n4WbW&ashby_jid=087011f5-17f1-4f27-a352-ac11f6a5ba58#apply",
+    "groundTruthFields": { "coreLanguage": "Python", "salaryMin": 170000, "salaryMax": 200000, "statedYearsRequired": 4, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.gem.com/function-health/am9icG9zdDqVwVMOmC2miiMCP1DzsNxH?src=LinkedIn",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": null, "salaryMax": null, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/oddball/jobs/8210661003?gh_src=lsq7rq2r3us",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 110000, "salaryMax": 150000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://zenity.io/careers/remote-united-states/sr-software-engineer/54.A6C?coref=1.11.p5C_CA16",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 180000, "salaryMax": 250000, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.lever.co/iheartjane/f8b240e5-ccdb-4e65-a4ce-1179e15ce35c/apply?source=LinkedIn",
+    "groundTruthFields": { "coreLanguage": "Go", "salaryMin": 136000, "salaryMax": 185000, "statedYearsRequired": 4, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/life360/jobs/8952155002",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 148000, "salaryMax": 216000, "statedYearsRequired": 7, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/Veilant/744000162810228-software-engineer-front-end?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 100000, "salaryMax": 145000, "statedYearsRequired": 3, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24?src=LinkedIn",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 168000, "salaryMax": 324500, "statedYearsRequired": 2, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://www.visionmentixsoftware.com/careers/fs-dev-01",
+    "groundTruthFields": { "coreLanguage": "JavaScript", "salaryMin": null, "salaryMax": null, "statedYearsRequired": 3, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "pass", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/clickup/0cb4e985-a3fa-4b96-8441-3471bcdeb5af/application?utm_source=OrAo48EPGZ",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 160000, "salaryMax": 210000, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://careers.circle.com/us/en/apply?jobSeqNo=CIICIRUSJR101099EXTERNALENUS&utm_source=linkedin&utm_medium=phenom-feeds&src=LinkedIn&step=1&stepname=personalInformation",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 152500, "salaryMax": 205000, "statedYearsRequired": 4, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/hightouch-inc/3b805697-c41c-4f9b-92b8-4c683236f465?utm_source=aV6xRPjM6r",
+    "groundTruthFields": { "coreLanguage": "TypeScript", "salaryMin": 230000, "salaryMax": 230000, "statedYearsRequired": 2, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "pass", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/quo/54413dfb-f107-4376-8bd6-1ff2a8c1bee0/application?utm_source=LinkedInPaid",
+    "groundTruthFields": { "coreLanguage": "TypeScript", "salaryMin": null, "salaryMax": null, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "pass", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/hypori/jobs/6208453004?gh_src=7zuq7V",
+    "groundTruthFields": { "coreLanguage": "Java", "salaryMin": 180000, "salaryMax": 195000, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://careers.astranahealth.com/postings/22ddf6b9-1f8b-4532-9fca-ecf0e6b1b5ed/applications/new?utm_medium=job_board&utm_source=linkedIn",
+    "groundTruthFields": { "coreLanguage": "TypeScript", "salaryMin": null, "salaryMax": null, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "pass", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/goteleport/f0ef2e82-1d4b-440c-b1b6-4f02e4472e37/application?utm_source=YAjAJLZ8WE",
+    "groundTruthFields": { "coreLanguage": "Go", "salaryMin": 189040, "salaryMax": 278000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/audiohook/4ffcc221-878d-4c56-ac69-c06615895f52/application?utm_source=vQemZ6WgrA",
+    "groundTruthFields": { "coreLanguage": "Python", "salaryMin": 140000, "salaryMax": 170000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/postscript/jobs/8525612002?gh_src=smpho5v72us",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 175000, "salaryMax": 220000, "statedYearsRequired": 6, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.lever.co/teamsnap/476ae966-f49a-42c4-aa44-116dd7bc3920/apply?lever-source=LinkedIn&source=LinkedIn",
+    "groundTruthFields": { "coreLanguage": "TypeScript", "salaryMin": 150000, "salaryMax": null, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "pass", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://www.bill.com/job?6223092004&gh_jid=6223092004&gh_src=a109ba074us",
+    "groundTruthFields": { "coreLanguage": "Java", "salaryMin": 110500, "salaryMax": 156000, "statedYearsRequired": 3, "noAiToolsRoundStated": true, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "fail", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.gem.com/function-health/am9icG9zdDpObAAp9yvLucHijYMqL_9R?src=LinkedIn",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": null, "salaryMax": null, "statedYearsRequired": 6, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/embed/job_app?token=8285182&for=coinbase",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 186065, "salaryMax": 218900, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://www.mongodb.com/careers/jobs/8065483",
+    "groundTruthFields": { "coreLanguage": "TypeScript", "salaryMin": 85000, "salaryMax": 230000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "pass", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/walrusfi/aa6fd41d-bdbd-4e88-bf32-73af8aa3a662/application",
+    "groundTruthFields": { "coreLanguage": "Python", "salaryMin": 190000, "salaryMax": 280000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "fail", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://careers.toasttab.com/jobs/software-engineer-ii-consumer-remote-united-states?gh_jid=8164283&gh_src=dbd19ebc1",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 104000, "salaryMax": 213000, "statedYearsRequired": 2, "noAiToolsRoundStated": true, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "fail", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/promptioinc/jobs/4520474009?gh_src=571z4usc9us&Gh_src=e29d71301us&t=3253f722teu",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 100000, "salaryMax": 150000, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://stripe.com/careers/apply/technical-solutions-engineer/7919030?gh_src=73vnei",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 134600, "salaryMax": 201800, "statedYearsRequired": 4, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.gem.com/blazetalent/am9icG9zdDrdL5jugqtbhsITNesj_kPt?utm_source=GemLink&utm_medium=c291cmNlOmom7hFJ5S1uL7X0wEDaG3g",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": null, "salaryMax": null, "statedYearsRequired": 4, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "needs-review", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.gem.com/blazetalent/am9icG9zdDpzTHmG-DeFu8goUD3XxKNT?utm_source=GemLink&utm_medium=c291cmNlOmom7hFJ5S1uL7X0wEDaG3g",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 140000, "salaryMax": 180000, "statedYearsRequired": 5, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "pass" }
+  },
+  {
+    "url": "https://jobs.lever.co/filevine/687fa122-fb59-478c-a844-730254b1420d/apply?lever-source=LinkedIn&source=LinkedIn&lever-source=LinkedInJobs&lever-origin=applied&lever-source%255B%255D=LinkedIn&_pc=193155&lever-source=LinkedInJobs",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 160000, "salaryMax": 190000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/perimetercompute/8be1d7dd-2a50-4725-92de-ce1bae351d47/application?utm_source=4kB6NPNyym",
+    "groundTruthFields": { "coreLanguage": null, "salaryMin": 150000, "salaryMax": 250000, "statedYearsRequired": null, "noAiToolsRoundStated": false, "extractionConfidence": "high" },
+    "groundTruthDealbreakers": { "stackMismatch": "needs-review", "interviewFormatMismatch": "pass", "salaryFloor": "pass", "seniorityMismatch": "needs-review" }
+  }
+]
