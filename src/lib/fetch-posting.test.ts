@@ -72,6 +72,22 @@ describe('fetchPostingHtml', () => {
       expect(fetchMock).not.toHaveBeenCalled();
     });
 
+    it('rejects the IPv6 loopback address without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('http://[::1]/');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
+    it('rejects an IPv6-mapped IPv4 loopback address without calling fetch', async () => {
+      const fetchMock = vi.fn();
+      vi.stubGlobal('fetch', fetchMock);
+      const result = await fetchPostingHtml('http://[::ffff:127.0.0.1]/');
+      expect(result.ok).toBe(false);
+      expect(fetchMock).not.toHaveBeenCalled();
+    });
+
     it('still allows a public https URL through to fetch', async () => {
       const fetchMock = vi.fn().mockResolvedValue({ ok: true, status: 200, text: async () => '<html>job</html>' });
       vi.stubGlobal('fetch', fetchMock);

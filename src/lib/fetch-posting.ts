@@ -19,15 +19,52 @@ function isBlockedIPv4(hostname: string): boolean {
   return false;
 }
 
+// The URL API always brackets an IPv6 hostname (e.g. "[::1]"), so strip the brackets before
+// comparing against the bare literals in BLOCKED_HOSTNAMES or the ::ffff: mapped-IPv4 check.
+function stripBrackets(hostname: string): string {
+  if (hostname.startsWith('[') && hostname.endsWith(']')) {
+    return hostname.slice(1, -1);
+  }
+  return hostname;
+}
+
+// An IPv4-mapped IPv6 address (::ffff:a.b.c.d) is still routable to that IPv4 address. Node's
+// URL parser normalizes the dotted form to hex groups (e.g. "::ffff:127.0.0.1" becomes
+// "::ffff:7f00:1"), so this handles both the dotted and hex representations.
+function extractMappedIPv4(hostname: string): string | null {
+  const match = hostname.match(/^::ffff:(.+)$/i);
+  if (!match) return null;
+  const rest = match[1];
+  if (/^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(rest)) {
+    return rest;
+  }
+  const hexMatch = rest.match(/^([0-9a-f]{1,4}):([0-9a-f]{1,4})$/i);
+  if (hexMatch) {
+    const high = parseInt(hexMatch[1], 16);
+    const low = parseInt(hexMatch[2], 16);
+    return [
+      (high >> 8) & 0xff,
+      high & 0xff,
+      (low >> 8) & 0xff,
+      low & 0xff,
+    ].join('.');
+  }
+  return null;
+}
+
 function isBlockedUrl(parsed: URL): boolean {
   if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
     return true;
   }
-  const hostname = parsed.hostname.toLowerCase();
+  const hostname = stripBrackets(parsed.hostname.toLowerCase());
   if (BLOCKED_HOSTNAMES.has(hostname)) {
     return true;
   }
-  return isBlockedIPv4(hostname);
+  if (isBlockedIPv4(hostname)) {
+    return true;
+  }
+  const mappedIPv4 = extractMappedIPv4(hostname);
+  return mappedIPv4 !== null && isBlockedIPv4(mappedIPv4);
 }
 
 export async function fetchPostingHtml(url: string): Promise<FetchResult> {
