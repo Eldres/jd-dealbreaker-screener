@@ -41,3 +41,9 @@ export type EvalItem = {
   groundTruthFields: ExtractionResult;
   groundTruthDealbreakers: DealbreakerReport;
 };
+
+export type EvalRunResult = {
+  timestamp: string;
+  fieldAccuracy: Record<string, number>;
+  dealbreakerScores: Record<string, { precision: number; recall: number }>;
+};

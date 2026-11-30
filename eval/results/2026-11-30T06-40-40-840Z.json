@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-30T06:40:40.840Z",
+  "fieldAccuracy": {
+    "coreLanguage": 0.25806451612903225,
+    "salaryMin": 0.3870967741935484,
+    "salaryMax": 0.41935483870967744,
+    "statedYearsRequired": 0.3870967741935484,
+    "noAiToolsRoundStated": 0.5483870967741935
+  },
+  "dealbreakerScores": {
+    "stackMismatch": {
+      "precision": 0.25,
+      "recall": 0.5
+    },
+    "interviewFormatMismatch": {
+      "precision": 1,
+      "recall": 0.5
+    },
+    "salaryFloor": {
+      "precision": 0,
+      "recall": 0
+    },
+    "seniorityMismatch": {
+      "precision": 0,
+      "recall": 0
+    }
+  }
+}
